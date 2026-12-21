@@ -1,13 +1,13 @@
 <div align="center">
-  
+
 # Hey, I'm Wesley 👋
 
-### Senior Full-Stack & AI Engineer · 12+ Years · Ex-Tencent WeChat Pay
+### AI Agent & Full-Stack Builder · Hong Kong (Remote)
 
-*Building intelligent systems that ship real value — from payment infra serving 1B+ users to AI agents that work autonomously.*
+*Building reliable AI agent runtimes, high-concurrency financial & security systems, and developer tools that ship real-world value.*
 
 [![GitHub](https://img.shields.io/badge/-imwyvern-181717?style=for-the-badge&logo=github)](https://github.com/imwyvern)
-[![Email](https://img.shields.io/badge/-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imwyvern@gmail.com)
+[![Email](https://img.shields.io/badge/-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wpkreg@gmail.com)
 
 </div>
 
@@ -19,14 +19,14 @@
 <tr>
 <td width="50%">
 
-**🤖 [OpenClaw](https://github.com/nicepkg/openclaw)** — Active Contributor
-> Personal AI assistant with multi-model orchestration (Claude/GPT/Gemini), persistent memory, and 50+ daily automated tasks. Think "J.A.R.V.I.S. for developers."
+**🤖 [OpenClaw](https://github.com/nicepkg/openclaw)** — Upstream Contributor
+> TypeScript AI Agent Runtime with multi-model orchestration, ACP session recovery, and sub-agent progress streaming (merged PRs `#40700`, `#52209`).
 
 </td>
 <td width="50%">
 
-**🎬 [MediaClaw](https://github.com/imwyvern/mediaclaw-server)**
-> AI-powered content monetization engine. Automated viral video discovery → brand integration → multi-platform distribution. Built with Next.js + Python + LLM pipeline.
+**🛡️ [Security & Agent Write-ups](https://github.com/imwyvern/writeups)**
+> Offensive & defensive security research on MCP workspace sandbox escapes, SSRF-to-webhook signature replay chains, and agent tool-boundary hardening.
 
 </td>
 </tr>
@@ -34,13 +34,13 @@
 <td width="50%">
 
 **⚡ [AIWorkFlowSkill](https://github.com/imwyvern/AIWorkFlowSkill)**
-> Modular AI skill library for intelligent task automation. Plug-and-play skills for code review, deployment, data processing, and more.
+> Modular AI skill library & CLI autopilot covering end-to-end product specs, automated code review, regression testing, and fault-tolerant execution.
 
 </td>
 <td width="50%">
 
-**🎯 [Boss AutoGreet](https://github.com/imwyvern/boss-autogreet)**
-> Playwright-based automation for Boss直聘. Stealth mode, human-like behavior simulation, persistent sessions. Cross-platform (macOS/Windows/Linux).
+**🎬 [MediaClaw](https://github.com/imwyvern/mediaclaw-server)**
+> AI-powered multi-platform content & growth pipeline — automated topic discovery, multimodal generation, and funnel analytics built with Next.js + Python.
 
 </td>
 </tr>
@@ -48,23 +48,11 @@
 
 ---
 
-### 💼 Career Highlights
+### 🧩 Core Focus Areas
 
-```
-🏦 Tencent WeChat Pay (2018-2022)
-   └─ Payment infra for 1B+ users · 50M+ monthly transactions
-   └─ Real-time risk control: 500K+ events/min, 99.2% fraud detection
-   └─ Merchant platform: 2,000+ merchants, onboarding 2wk → 3days
-
-🛒 E-Commerce & Fintech (2014-2018)  
-   └─ Full purchase funnel platforms · 10K+ DAU · 99.9% uptime
-   └─ Monolith → microservices migration: deploy 4hr → 15min
-
-🤖 Independent AI/ML Contractor (2022-Present)
-   └─ Multi-agent orchestration: 4+ concurrent AI dev pipelines
-   └─ Cross-platform marketplace: 50K+ MAU, $200K+ GMV
-   └─ AI persistent memory: 3-tier architecture, 95%+ recall rate
-```
+- **AI Agents & Runtime Security** — Multi-agent orchestration, Model Context Protocol (MCP) integrations, sandboxed tool execution, and structured evaluation pipelines.
+- **FinTech, Web3 & Risk Infrastructure** — Multi-chain wallet architectures, payment & settlement workflows, real-time market data pipelines, and transaction risk controls.
+- **Full-Stack Product & Growth Engineering** — End-to-end delivery from 0→1 product architecture (TypeScript / Go / Python / Rust) to data-driven user acquisition & retention loops.
 
 ---
 
@@ -125,12 +113,8 @@
 
 <div align="center">
 
-### 🤝 Open to Opportunities
+### 🤝 Open to Remote Collaboration
 
-**Full-time remote · Contract · Open source collaboration**
-
-*Senior Full-Stack Engineer · AI/ML Engineer · Technical Lead*
-
-Available in US Pacific timezone (PST/PDT)
+**Hong Kong (Remote) · Collaborating across APAC, Europe & US timezones**
 
 </div>
